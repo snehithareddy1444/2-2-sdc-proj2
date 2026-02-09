@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">ಭಾಷಾ ಬೆಂಬಲ ಅಪ್ಲಿಕೇಶನ್</string>
+    <string name="welcome_message">ಭಾಷಾ ಬೆಂಬಲ ಅಪ್ಲಿಕೇಶನ್‌ಗೆ ಸ್ವಾಗತ!</string>
+    <string name="instruction">ಅನುವಾದಗಳನ್ನು ನೋಡಲು ನಿಮ್ಮ ಸಾಧನದ ಭಾಷೆಯನ್ನು ಬದಲಾಯಿಸಿ</string>
+    <string name="current_language">ಪ್ರಸ್ತುತ ಭಾಷೆ: ಕನ್ನಡ</string>
+    <string name="change_language">ಭಾಷೆಯನ್ನು ಬದಲಾಯಿಸಿ</string>
+    <string name="features_title">ಅಪ್ಲಿಕೇಶನ್ ವೈಶಿಷ್ಟ್ಯಗಳು:</string>
+    <string name="feature_1">• ಬಹುಭಾಷಾ ಬೆಂಬಲ</string>
+    <string name="feature_2">• ಪ್ರದೇಶ ಸೆಟ್ಟಿಂಗ್‌ಗಳನ್ನು ಸ್ವಯಂಚಾಲಿತವಾಗಿ ಗುರುತಿಸುವುದು</string>
+    <string name="feature_3">• ಹೊಸ ಭಾಷೆಗಳನ್ನು ಸುಲಭವಾಗಿ ಸೇರಿಸಬಹುದು</string>
+</resources>

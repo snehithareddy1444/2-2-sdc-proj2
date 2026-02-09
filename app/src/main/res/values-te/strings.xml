@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">భాషా సహాయ యాప్</string>
+    <string name="welcome_message">భాషా సహాయ యాప్‌కు స్వాగతం!</string>
+    <string name="instruction">అనువాదాలను చూడటానికి మీ పరికర భాషను మార్చండి</string>
+    <string name="current_language">ప్రస్తుత భాష: తెలుగు</string>
+    <string name="change_language">భాషను మార్చండి</string>
+    <string name="features_title">యాప్ లక్షణాలు:</string>
+    <string name="feature_1">• బహుభాషా మద్దతు</string>
+    <string name="feature_2">• ప్రాంతీయ సెట్టింగ్స్‌ను స్వయంచాలకంగా గుర్తించడం</string>
+    <string name="feature_3">• కొత్త భాషలను సులభంగా జోడించవచ్చు</string>
+</resources>

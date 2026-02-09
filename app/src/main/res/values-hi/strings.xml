@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">भाषा सहायता ऐप</string>
+    <string name="welcome_message">भाषा सहायता ऐप में आपका स्वागत है!</string>
+    <string name="instruction">अनुवाद देखने के लिए अपने डिवाइस की भाषा बदलें</string>
+    <string name="current_language">वर्तमान भाषा: हिन्दी</string>
+    <string name="change_language">भाषा बदलें</string>
+    <string name="features_title">ऐप की विशेषताएँ:</string>
+    <string name="feature_1">• बहुभाषी समर्थन</string>
+    <string name="feature_2">• क्षेत्रीय सेटिंग्स का स्वतः पता लगाना</string>
+    <string name="feature_3">• नई भाषाएँ आसानी से जोड़ें</string>
+</resources>

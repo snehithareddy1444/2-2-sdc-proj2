@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">மொழி ஆதரவு செயலி</string>
+    <string name="welcome_message">மொழி ஆதரவு செயலிக்கு வரவேற்கிறோம்!</string>
+    <string name="instruction">மொழிபெயர்ப்புகளை காண உங்கள் சாதனத்தின் மொழியை மாற்றவும்</string>
+    <string name="current_language">தற்போதைய மொழி: தமிழ்</string>
+    <string name="change_language">மொழியை மாற்றவும்</string>
+    <string name="features_title">செயலியின் அம்சங்கள்:</string>
+    <string name="feature_1">• பல மொழி ஆதரவு</string>
+    <string name="feature_2">• பகுதி அமைப்பை தானாக கண்டறிதல்</string>
+    <string name="feature_3">• புதிய மொழிகளை எளிதாக சேர்க்கலாம்</string>
+</resources>
